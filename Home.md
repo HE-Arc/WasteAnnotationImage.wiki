@@ -12,10 +12,10 @@ WasteAnnotationImage est un site qui permet aux utilisateurs de se connecter et 
    * Créer une base de données d’images
    * Création de l’interface pour visualiser les images
 3. Annotation d’image
-   a. Créer une liste de label, tag pour les déchets
-   b. Choisir le tag via l'interface
-   c. Récupérer les coordonnées du clic sur l’image
-   d. Dessiner un rectangle ou un rond à l’emplacement du clic
+   * Créer une liste de label, tag pour les déchets
+   * Choisir le tag via l'interface
+   * Récupérer les coordonnées du clic sur l’image
+   * Dessiner un rectangle ou un rond à l’emplacement du clic
 4. Sauvegarder les annotations
 ## Objectifs secondaires
 1. Système de création de compte
