@@ -6,7 +6,7 @@ WasteAnnotationImage est un site qui permet aux utilisateurs de se connecter et 
 # Cahier des charges
 ## Objectifs principaux
 1. Système de login (avec utilisateur prédéfinis)
-   * Créer une base de données d’utilisateurs
+   * Créer système de login/logout
    * Création interface de login
 2. Liste d’images disponibles
    * Créer une table(bd) pour les images
